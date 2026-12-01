@@ -4,23 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Kipowi</title>
         <item>
-            <title>0.8.4</title>
-            <pubDate>Wed, 28 Oct 2026 21:28:16 +0100</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+            <title>0.9.0</title>
+            <pubDate>Tue, 01 Dec 2026 15:51:05 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Kipowi 0.8.4</h2>
+            <description><![CDATA[<h2>Kipowi 0.9.0</h2>
 <ul>
-<li>Choose the bit depth when exporting WAV or AIFF: the source's, 24, 16 or 8. Eight is the lo-fi one — a quarter of the size of 32-bit float and audibly grainy.</li>
-<li>Cut out now works properly on an audio file. The waveform is redrawn for the clip that is left, level moves follow the sound rather than staying where they were, and the exported file is the cut version — it used to be written from the uncut original.</li>
-<li>A movie's soundtrack gets the same rate and channel settings as an audio export. Kipowi used to write every movie as stereo at 48 kHz whatever went in; now Source means the source, and a change is stated before you commit to it.</li>
-<li>The export panel is grouped into File, Picture and Sound instead of one long list of rows, and the size estimate is set apart from everything above it.</li>
+<li>Subtitles from the clip's own sound. Playback → Make Subs from Audio… opens one window: install a speech model, pick English or Danish, press Generate. Whisper runs on your Mac — nothing is uploaded, and the model is only downloaded if you ask for it. Seventy seconds of dialogue took four seconds on an Apple Silicon Mac.</li>
+<li>The cues are written as a JSON file beside the clip, and that file is the original. Fixing a time means editing it, and Kipowi reloads it the moment it changes on disk.</li>
+<li>A CC key in the top right of the picture turns the subtitles on and off. It is grey when the clip has none, and opens the window that would make some.</li>
+<li>File → Export Subs… writes an .srt, trimmed to the in and out points.</li>
+<li>Burn in: a Subs row in the export panel draws the lines into the picture itself. It is off unless you ask for it, because a burned-in subtitle cannot be turned off again.</li>
+<li>Matroska and RAW clips cannot be transcribed yet — their sound comes from a different decoder — and Kipowi says so rather than failing halfway.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.8.4/Kipowi-0.8.4.dmg" length="70984222" type="application/octet-stream" sparkle:edSignature="yHRawLeYfGFGowtiY2UX1DTJ8kfNtYSsSHzG5iXH1SIKhl71EyKGBCeAEDYjeU81RoJ/4+f2Q/Ek384YnkCMBw=="></enclosure>
+            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.9.0/Kipowi-0.9.0.dmg" length="74076554" type="application/octet-stream" sparkle:edSignature="dvZ70UqtpQ0qiLYxBkUmbj82dqPG026AW5Yzrvn/laFqHub1T4VykEgDGebYM9BuOnG9FhTp6HopDXOqlrDuCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HFc2nSWJ8XhNgjcYYgdVeivGeKOYSjj6k6QHm6GZe1OlOKOhF/487Tle3yrgtUoI2DX60Ay9BTLdZ8Lyt62rCA==
-length: 1959
+edSignature: Blclg8RsiX4kI8FMlZEDg0il4BJjMs00ga23y4slyUPH+iP0MxkAFLbrNq7H095v+aEnoYzrXkXkx0aNNEEODg==
+length: 2223
 -->
