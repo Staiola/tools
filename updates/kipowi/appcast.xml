@@ -4,25 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Kipowi</title>
         <item>
-            <title>0.9.0</title>
-            <pubDate>Tue, 01 Dec 2026 15:51:05 +0100</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <title>0.10.0</title>
+            <pubDate>Sat, 19 Dec 2026 01:57:36 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Kipowi 0.9.0</h2>
+            <description><![CDATA[<h2>Kipowi 0.10.0</h2>
 <ul>
-<li>Subtitles from the clip's own sound. Playback → Make Subs from Audio… opens one window: install a speech model, pick English or Danish, press Generate. Whisper runs on your Mac — nothing is uploaded, and the model is only downloaded if you ask for it. Seventy seconds of dialogue took four seconds on an Apple Silicon Mac.</li>
-<li>The cues are written as a JSON file beside the clip, and that file is the original. Fixing a time means editing it, and Kipowi reloads it the moment it changes on disk.</li>
-<li>A CC key in the top right of the picture turns the subtitles on and off. It is grey when the clip has none, and opens the window that would make some.</li>
-<li>File → Export Subs… writes an .srt, trimmed to the in and out points.</li>
-<li>Burn in: a Subs row in the export panel draws the lines into the picture itself. It is off unless you ask for it, because a burned-in subtitle cannot be turned off again.</li>
-<li>Matroska and RAW clips cannot be transcribed yet — their sound comes from a different decoder — and Kipowi says so rather than failing halfway.</li>
+<li>File → Load Subs… reads an .srt or a Kipowi cue file and makes it this clip's subtitles, so they no longer have to come from transcribing. A loaded file behaves like a generated one everywhere after that: on the picture, in the editor, burned into an export. The reader takes the messy files that exist in the wild — old line endings, Latin-1 text, italics and positioning markup, a comma or a full stop before the fraction — and drops a cue whose times will not parse rather than guessing at them.</li>
+<li>Playback → Subtitle Editor (⇧⌘U) opens the cues as a list in a window beside the player. The line being spoken is lit and scrolls into view, clicking a line jumps to it, and Return breaks a subtitle into two lines with the picture following as you type.</li>
+<li>Each in and out point can be typed, nudged a tenth of a second at a time, or set to wherever the playhead is — play up to the word, click, done. Every change is written to the cue file as you make it; there is no Save.</li>
+<li>Playback → Edit Subs as Text…, Show Subs in Finder and a right-click on the CC key reach the same things. Closing the Make Subs window used to leave no way back to the subtitles at all.</li>
+<li>A cue file with a typo in it now says so: the CC key turns red and the strip under the picture reads CUE FILE UNREADABLE. Before this, Kipowi kept showing the last subtitles it had managed to read and said nothing.</li>
+<li>⌘Z works in windows other than the main one. In the subtitle editor it takes back a text change, a nudged time, an added or deleted line; ⇧⌘Z puts it back.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.9.0/Kipowi-0.9.0.dmg" length="74076554" type="application/octet-stream" sparkle:edSignature="dvZ70UqtpQ0qiLYxBkUmbj82dqPG026AW5Yzrvn/laFqHub1T4VykEgDGebYM9BuOnG9FhTp6HopDXOqlrDuCQ=="></enclosure>
+            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.10.0/Kipowi-0.10.0.dmg" length="74319672" type="application/octet-stream" sparkle:edSignature="wAtqgOyQfxL055P+mkJJi+omwU0sm1/DQb2r1KCxYYEJ3/QbgMuYY8tsgV8swh5lIroDy1JKzjGcwERpX+iJDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Blclg8RsiX4kI8FMlZEDg0il4BJjMs00ga23y4slyUPH+iP0MxkAFLbrNq7H095v+aEnoYzrXkXkx0aNNEEODg==
-length: 2223
+edSignature: G4HvBxzNUctypxxuW5SIb9W2Xq6HFbL2PkEmUeoGNxgoETpziKRwma63gr20kRCTZxZ6mDvlWWzawB07ONDNBQ==
+length: 2741
 -->
