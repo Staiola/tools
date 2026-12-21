@@ -4,23 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Kipowi</title>
         <item>
-            <title>0.10.1</title>
-            <pubDate>Mon, 21 Dec 2026 01:05:09 +0100</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <title>0.11.0</title>
+            <pubDate>Mon, 21 Dec 2026 15:07:11 +0100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Kipowi 0.10.1</h2>
+            <description><![CDATA[<h2>Kipowi 0.11.0</h2>
 <ul>
-<li>An .mkv with sound and no picture now opens as audio, with the waveform, trims and MP3 or WAV export. These failed before with "no usable video". The same goes for radio and stream recordings that are really MPEG-TS, whatever they are called, and for .mka and Ogg files that macOS will not read on its own.</li>
-<li>The sound is copied as it is when macOS can play the codec (AAC, MP3, Opus, FLAC and others); anything else is decoded to ALAC, which is lossless. The original file is not touched.</li>
-<li>When a file is not what its name says, the strip under the waveform says so, for example MPEG-TS, NOT MATROSKA.</li>
-<li>MKV files with a picture play as before.</li>
+<li>Convert many files at once: drop a folder or several audio files on the window, or choose File ▸ Convert Several… (⌥⌘E). Every file is converted whole to WAV, AIFF, M4A or MP3, with the same rate, channel and bitrate choices as the export panel. One file on its own still opens as a clip.</li>
+<li>The converted files go into a new folder named for the format, such as mp3s, beside the originals, or into a folder you choose. Nothing is overwritten: files already converted, files without sound and files in subfolders are listed before you start and left alone.</li>
+<li>Sound-only .mkv files and radio captures can be converted too.</li>
+<li>MP3 export stops with an error if the encoder stops responding, instead of waiting forever, and checks the sample rate of the finished file.</li>
+<li>M4A export of a 22.05 kHz file at Medium or High no longer fails; the file is written at 44.1 kHz so the chosen bitrate fits.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.10.1/Kipowi-0.10.1.dmg" length="74370902" type="application/octet-stream" sparkle:edSignature="l8GeDox20NekWCLFdt6mo0ds/PXP7N4P20tPZqMLC2HObpeSE+8ofLEt1Fu9FxXhDnCEaECGScXlqicfXtmOAQ=="></enclosure>
+            <enclosure url="https://github.com/Staiola/tools/releases/download/kipowi-v0.11.0/Kipowi-0.11.0.dmg" length="74775020" type="application/octet-stream" sparkle:edSignature="MjrXqUElhXTnRAmD0IkrQhr2Q9uwRDlPHl+3gVESHLSIruRDrRdLS2ygChm5p0hyR7joMOnkyvn7DeIDRY/TBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EpYW1YhJK4BOciUEgRUjkWSF1+EDNBk6oblW0GncpRJw5QqP+hXegP6W8vPgiyEakbV1ooHCrHjfWRkvjeRYDQ==
-length: 1809
+edSignature: 5ReLayKJIBORiCqPeJ6msKA+TDoLkSHNv3Gzzbsi8L9ntvc3gkYRIjq7q0dBwZOvM67OBt5Pk0cRV6Ul8ltNDw==
+length: 2069
 -->
